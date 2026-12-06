@@ -1,3 +1,5 @@
+> **Moved.** This tool now lives in [jubscodes/harness](https://github.com/jubscodes/harness/tree/main/skills/claude-memory-graph), with the rest of my agent tooling. This repo is archived.
+
 # claude-memory-graph
 
 A [Claude Code](https://claude.com/claude-code) skill that turns your memories into an interactive graph. Every memory in `~/.claude/projects/*/memory/` becomes a node. Nodes cluster by project, projects group into workspaces, and `[[links]]` between memories become edges.
